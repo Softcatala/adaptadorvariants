@@ -394,8 +394,8 @@ s/\([^_&[:alnum:]]\|^\)Desar\(à\|às\|é\|em\|eu\|an\|ia\|ies\|ien\|íem\|íeu\
 s/\([^_&[:alnum:]]\|^\)es desi\(n\|s\|\)\([^[:alnum:]]\|$\)/\1es guarde\2\3/g
 s/\([^_&[:alnum:]]\|^\)desi\(n\|s\|\)\([^[:alnum:]]\|$\)/\1guarde\2\3/g
 s/\([^_&[:alnum:]]\|^\)desa\(t\|da\|ts\|des\)\([^[:alnum:]]\|$\)/\1guarda\2\3/g
-s/\([^_&[:alnum:]]\|^\)des\(a\|en\|ar\|eu\|at\|ada\|ats\|ades\)\([^[:alnum:]]\|$\)/\1guard\2\3/g
-s/\([^_&[:alnum:]]\|^\)Des\(a\|en\|ar\|eu\|at\|ada\|ats\|ades\)\([^[:alnum:]]\|$\)/\1Guard\2\3/g
+s/\([^_&[:alnum:]]\|^\)des\(a\|en\|ar\|eu\|at\|ada\|ats\|ades\|ant\)\([^[:alnum:]]\|$\)/\1guard\2\3/g
+s/\([^_&[:alnum:]]\|^\)Des\(a\|en\|ar\|eu\|at\|ada\|ats\|ades\|ant\)\([^[:alnum:]]\|$\)/\1Guard\2\3/g
 
 
 # Anti-pífies genèrics
