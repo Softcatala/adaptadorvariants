@@ -13,9 +13,6 @@ El repositori conté el mateix conjunt de regles d'adaptació (formes verbals, l
 | Adaptar un arbre de directoris | `tools/adapta_recursivament.sh`, `tools/adapta_arbre` | directori amb `.po` |
 | Adaptar els paquets de Firefox/Thunderbird | `tools/mozilla/` | directori amb `.po` |
 | Adaptar el projecte KDE (SVN, Pology) | `tools/kde_project/` | branques `l10n-kf5`/`l10n-kf6` |
-| Adaptar LibreOffice (Weblate) | `programs/libreoffice/` | API de Weblate |
-| Adaptar VirtualBox (Qt `.ts`) | `programs/virtualbox/` | `.ts` → `.ts` |
-| Adaptar FileZilla | `programs/filezilla/` | `.po` |
 | Adaptar text solt amb LanguageTool | `adaptador-languagetool/` | stdin → stdout |
 | Adaptar text solt amb regles XML | `adaptador.py` + `replacements.xml` | text → text |
 | Adaptar text via web | `Adaptador/` (web2py) | formulari web |
@@ -51,16 +48,6 @@ Flux de treball per a la traducció de KDE a partir del SVN (`l10n-kf5`/`l10n-kf
 * `all-src2valencia-adapta.sed`, `all-src2valencia.sed`, `all-src2valencia-esmena.sed` -- adaptació a la variant valenciana.
 * `append-a_en.in` -- llista auxiliar per a la regla *a → en*.
 * `rules/*.rules` -- regles de Pology (`posieve`) per al control de qualitat.
-
-## Programes (`programs/`)
-
-Utilitats per a adaptar programes concrets. Cal executar-les **des de l'arrel del repositori**.
-
-* **VirtualBox** -- `bash programs/virtualbox/virtualbox-valencia.sh` (necessita Docker). Baixa `VirtualBox_ca.ts` i `qt_ca.ts`, les adapta dins un contenidor i deixa `virtualbox_valencia.ts` i `qt_valencia.ts` a `programs/virtualbox/`.
-* **LibreOffice** -- `./programs/libreoffice/libreoffice-valencia.sh`. Fa servir `pipenv` i la API de [Weblate de TDF](https://translations.documentfoundation.org/api/) per a descarregar, adaptar i pujar les traduccions. També s'executa a GitLab CI amb la variable `PROGRAM=LIBREOFFICE` (`.gitlab-ci.yml`).
-* **FileZilla** -- `bash programs/filezilla/filezilla-valencia.sh`. Descarrega `ca.po` d'upstream i genera `ca-valencia.po` a `programs/filezilla/translations/`. L'enviament és manual, per correu (vegeu <https://filezilla-project.org/translations.php>).
-
-Els scripts de LibreOffice i FileZilla copien `tools/` i hi afegeixen `Last-Translator` i `Language-Team` amb les dades de l'equip d'adaptacions.
 
 ## Altres adaptadors
 
